@@ -1,0 +1,6 @@
+node_modules/
+# A base tem dados internos: vai para o Firebase, nunca para o GitHub
+functions/private/
+.env
+*.local
+.firebase/

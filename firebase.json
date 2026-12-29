@@ -1,0 +1,13 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*"],
+    "rewrites": [
+      { "source": "/api/**", "function": { "functionId": "api", "region": "southamerica-east1" } }
+    ],
+    "headers": [
+      { "source": "**", "headers": [{ "key": "X-Frame-Options", "value": "DENY" }, { "key": "X-Robots-Tag", "value": "noindex" }] }
+    ]
+  },
+  "functions": [{ "source": "functions", "codebase": "default", "ignore": ["node_modules", ".git", "test"] }]
+}
